@@ -10,6 +10,8 @@ Examples are available for
 and [PyQt5](https://github.com/pythonguis/15-minute-apps/tree/master/pyqt5)
 
 > Many of these examples have more detailed write-ups on the [Python GUIs website](https://www.pythonguis.com/). If you're new to creating GUI apps check out the introductory [PyQt6 tutorial](https://www.pythonguis.com/pyqt6-tutorial/) or [PySide6 tutorial](https://www.pythonguis.com/pyside6-tutorial/).
+>
+> fake change
 
 ## The demo apps
 
